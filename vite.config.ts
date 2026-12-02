@@ -6,7 +6,7 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/ScreenCraft-Studio/',
+    base: '/Revista-3-de-3-IHC/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
